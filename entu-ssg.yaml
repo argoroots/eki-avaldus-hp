@@ -9,7 +9,7 @@ styl: ./src/_styles
 build: ./dist
 
 server:
-    port: 4000
+    port: 4444
     public: ./public
 
 dev:
